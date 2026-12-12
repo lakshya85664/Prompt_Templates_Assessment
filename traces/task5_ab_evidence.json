@@ -1,0 +1,372 @@
+{
+  "prompt_name": "sentiment",
+  "dataset_cases": 20,
+  "total_planned_model_calls": 40,
+  "version_a": {
+    "version": "1.0.0",
+    "total_cases": 20,
+    "correct": 16,
+    "incorrect": 4,
+    "accuracy": 0.8,
+    "accuracy_percent": 80.0,
+    "successful_calls": 20,
+    "failed_cases": 0,
+    "average_latency_seconds": 4.3025,
+    "prediction_counts": {
+      "positive": 5,
+      "negative": 5,
+      "neutral": 10
+    },
+    "results": [
+      {
+        "case_id": "C01",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 1.1782,
+        "status": "completed"
+      },
+      {
+        "case_id": "C02",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 3.7401,
+        "status": "completed"
+      },
+      {
+        "case_id": "C03",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.5129,
+        "status": "completed"
+      },
+      {
+        "case_id": "C04",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 5.1318,
+        "status": "completed"
+      },
+      {
+        "case_id": "C05",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 3.9236,
+        "status": "completed"
+      },
+      {
+        "case_id": "C06",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 5.1012,
+        "status": "completed"
+      },
+      {
+        "case_id": "C07",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.2435,
+        "status": "completed"
+      },
+      {
+        "case_id": "C08",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.0952,
+        "status": "completed"
+      },
+      {
+        "case_id": "C09",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.9584,
+        "status": "completed"
+      },
+      {
+        "case_id": "C10",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.1097,
+        "status": "completed"
+      },
+      {
+        "case_id": "C11",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.9218,
+        "status": "completed"
+      },
+      {
+        "case_id": "C12",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 5.1111,
+        "status": "completed"
+      },
+      {
+        "case_id": "C13",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 3.7901,
+        "status": "completed"
+      },
+      {
+        "case_id": "C14",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.0887,
+        "status": "completed"
+      },
+      {
+        "case_id": "C15",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.917,
+        "status": "completed"
+      },
+      {
+        "case_id": "C16",
+        "expected": "negative",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.4107,
+        "status": "completed"
+      },
+      {
+        "case_id": "C17",
+        "expected": "positive",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 6.2667,
+        "status": "completed"
+      },
+      {
+        "case_id": "C18",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 2.433,
+        "status": "completed"
+      },
+      {
+        "case_id": "C19",
+        "expected": "negative",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.7074,
+        "status": "completed"
+      },
+      {
+        "case_id": "C20",
+        "expected": "positive",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.4096,
+        "status": "completed"
+      }
+    ]
+  },
+  "version_b": {
+    "version": "1.1.0",
+    "total_cases": 20,
+    "correct": 17,
+    "incorrect": 3,
+    "accuracy": 0.85,
+    "accuracy_percent": 85.0,
+    "successful_calls": 20,
+    "failed_cases": 0,
+    "average_latency_seconds": 4.5159,
+    "prediction_counts": {
+      "positive": 6,
+      "negative": 5,
+      "neutral": 9
+    },
+    "results": [
+      {
+        "case_id": "C01",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.6894,
+        "status": "completed"
+      },
+      {
+        "case_id": "C02",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.1639,
+        "status": "completed"
+      },
+      {
+        "case_id": "C03",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.9638,
+        "status": "completed"
+      },
+      {
+        "case_id": "C04",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.4281,
+        "status": "completed"
+      },
+      {
+        "case_id": "C05",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.5229,
+        "status": "completed"
+      },
+      {
+        "case_id": "C06",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.5685,
+        "status": "completed"
+      },
+      {
+        "case_id": "C07",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.3285,
+        "status": "completed"
+      },
+      {
+        "case_id": "C08",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.5812,
+        "status": "completed"
+      },
+      {
+        "case_id": "C09",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 4.81,
+        "status": "completed"
+      },
+      {
+        "case_id": "C10",
+        "expected": "negative",
+        "prediction": "negative",
+        "correct": true,
+        "latency_seconds": 3.8966,
+        "status": "completed"
+      },
+      {
+        "case_id": "C11",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.8099,
+        "status": "completed"
+      },
+      {
+        "case_id": "C12",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.6098,
+        "status": "completed"
+      },
+      {
+        "case_id": "C13",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.1989,
+        "status": "completed"
+      },
+      {
+        "case_id": "C14",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.6013,
+        "status": "completed"
+      },
+      {
+        "case_id": "C15",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.7191,
+        "status": "completed"
+      },
+      {
+        "case_id": "C16",
+        "expected": "negative",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.3955,
+        "status": "completed"
+      },
+      {
+        "case_id": "C17",
+        "expected": "positive",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.3105,
+        "status": "completed"
+      },
+      {
+        "case_id": "C18",
+        "expected": "neutral",
+        "prediction": "neutral",
+        "correct": true,
+        "latency_seconds": 4.8044,
+        "status": "completed"
+      },
+      {
+        "case_id": "C19",
+        "expected": "negative",
+        "prediction": "neutral",
+        "correct": false,
+        "latency_seconds": 4.4076,
+        "status": "completed"
+      },
+      {
+        "case_id": "C20",
+        "expected": "positive",
+        "prediction": "positive",
+        "correct": true,
+        "latency_seconds": 4.5082,
+        "status": "completed"
+      }
+    ]
+  },
+  "winner": "1.1.0",
+  "winner_reason": "Higher measured accuracy.",
+  "comparison_status": "completed",
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "dataset_name": "sentiment_ab_evaluation",
+  "dataset_version": "1.0.0",
+  "started_at": "2026-12-12T10:25:45.209755+00:00",
+  "finished_at": "2026-12-12T10:28:41.583369+00:00",
+  "elapsed_seconds": 176.374
+}

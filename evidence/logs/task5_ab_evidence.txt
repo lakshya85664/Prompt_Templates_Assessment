@@ -1,0 +1,28 @@
+TASK 5 - A/B PROMPT EVALUATION
+Dataset: sentiment_ab_evaluation
+Cases per version: 20
+Provider: Google Gemini
+Model: gemini-3.5-flash-lite
+
+Version: 1.0.0
+Correct: 16/20
+Incorrect: 4
+Accuracy: 80.0%
+Successful calls: 20
+Failed cases: 0
+Average latency: 4.3025
+Prediction counts: {'positive': 5, 'negative': 5, 'neutral': 10}
+
+Version: 1.1.0
+Correct: 17/20
+Incorrect: 3
+Accuracy: 85.0%
+Successful calls: 20
+Failed cases: 0
+Average latency: 4.5159
+Prediction counts: {'positive': 6, 'negative': 5, 'neutral': 9}
+
+Winner: 1.1.0
+Reason: Higher measured accuracy.
+Elapsed seconds: 176.374
+Trace: traces\task5_ab_evidence.json

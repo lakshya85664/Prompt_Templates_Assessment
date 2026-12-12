@@ -1,0 +1,28 @@
+
+{
+  "dataset_name": "sentiment_ab_evaluation",
+  "dataset_version": "1.0.0",
+  "description": "Fixed 20-case sentiment evaluation set for comparing prompt versions.",
+  "cases": [
+    {"id": "C01", "text": "I absolutely love this product. It works perfectly.", "expected": "positive"},
+    {"id": "C02", "text": "The delivery was quick and the packaging was excellent.", "expected": "positive"},
+    {"id": "C03", "text": "Customer support was friendly and solved my problem.", "expected": "positive"},
+    {"id": "C04", "text": "This is the best experience I have had with this service.", "expected": "positive"},
+    {"id": "C05", "text": "The quality is outstanding and I highly recommend it.", "expected": "positive"},
+    {"id": "C06", "text": "I am very disappointed. The product stopped working.", "expected": "negative"},
+    {"id": "C07", "text": "The delivery was late and the package was damaged.", "expected": "negative"},
+    {"id": "C08", "text": "Customer support was rude and completely unhelpful.", "expected": "negative"},
+    {"id": "C09", "text": "This was a waste of money. I regret buying it.", "expected": "negative"},
+    {"id": "C10", "text": "The application crashes every time I try to open it.", "expected": "negative"},
+    {"id": "C11", "text": "The package arrived yesterday.", "expected": "neutral"},
+    {"id": "C12", "text": "The product is available in three different colours.", "expected": "neutral"},
+    {"id": "C13", "text": "My appointment is scheduled for Monday morning.", "expected": "neutral"},
+    {"id": "C14", "text": "The order contains two books and one notebook.", "expected": "neutral"},
+    {"id": "C15", "text": "The store opens at nine o'clock.", "expected": "neutral"},
+    {"id": "C16", "text": "The design looks beautiful, but the battery life is terrible.", "expected": "negative"},
+    {"id": "C17", "text": "I liked the service, although the waiting time was too long.", "expected": "positive"},
+    {"id": "C18", "text": "It is neither impressive nor disappointing.", "expected": "neutral"},
+    {"id": "C19", "text": "The food was delicious, but the staff were extremely rude.", "expected": "negative"},
+    {"id": "C20", "text": "The product is reasonably priced and performs as expected.", "expected": "positive"}
+  ]
+}

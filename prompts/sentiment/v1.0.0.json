@@ -1,0 +1,15 @@
+
+{
+  "name": "sentiment_classifier",
+  "version": "1.0.0",
+  "description": "Initial sentiment classification prompt.",
+  "system_prompt": "Classify the sentiment of the supplied text. Reply with exactly one word: positive, negative, or neutral.",
+  "user_template": "<user_text>\n{text}\n</user_text>",
+  "allowed_outputs": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "created_by": "assessment",
+  "status": "stable"
+}

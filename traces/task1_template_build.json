@@ -1,0 +1,50 @@
+{
+  "task": "task1_template_build",
+  "timestamp": "2026-12-12T07:35:32.640530+00:00",
+  "template_type": "ChatPromptTemplate",
+  "few_shot_type": "FewShotChatMessagePromptTemplate",
+  "prompt_version": "1.0.0",
+  "required_variables": [
+    "text"
+  ],
+  "partial_variables": {
+    "version": "1.0.0"
+  },
+  "example_count": 3,
+  "input_text": "The service was excellent and the staff were helpful.",
+  "rendered_messages": [
+    {
+      "role": "system",
+      "content": "Classify sentiment. Reply with exactly one word: positive, negative, or neutral. Prompt version: 1.0.0."
+    },
+    {
+      "role": "human",
+      "content": "I love this product!"
+    },
+    {
+      "role": "ai",
+      "content": "positive"
+    },
+    {
+      "role": "human",
+      "content": "This is terrible."
+    },
+    {
+      "role": "ai",
+      "content": "negative"
+    },
+    {
+      "role": "human",
+      "content": "The product arrived today."
+    },
+    {
+      "role": "ai",
+      "content": "neutral"
+    },
+    {
+      "role": "human",
+      "content": "<user_text>\nThe service was excellent and the staff were helpful.\n</user_text>"
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,10 @@
+TASK 1 - PROMPT TEMPLATE BUILD
+Status: PASSED
+Template: ChatPromptTemplate
+Few-shot template: FewShotChatMessagePromptTemplate
+Prompt version: 1.0.0
+Required variables: ['text']
+Partial variables: {'version': '1.0.0'}
+Few-shot examples: 3
+Rendered messages: 8
+Trace: traces\task1_template_build.json

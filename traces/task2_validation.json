@@ -1,0 +1,37 @@
+{
+  "task": "task2_validation",
+  "timestamp": "2026-12-12T07:36:41.609924+00:00",
+  "template_version": "1.0.0",
+  "required_variables": [
+    "text"
+  ],
+  "partial_variables": {
+    "version": "1.0.0"
+  },
+  "checks": [
+    {
+      "case": "valid_input",
+      "status": "passed",
+      "message_count": 8
+    },
+    {
+      "case": "missing_variable",
+      "status": "rejected",
+      "error": "Prompt input validation failed: missing variables: ['text']"
+    },
+    {
+      "case": "extra_variable",
+      "status": "rejected",
+      "error": "Prompt input validation failed: unexpected variables: ['unexpected']"
+    },
+    {
+      "case": "partial_variable_override",
+      "status": "rejected",
+      "error": "Prompt input validation failed: unexpected variables: ['version']"
+    }
+  ],
+  "total_checks": 4,
+  "successful_renderings": 1,
+  "rejected_inputs": 3,
+  "status": "passed"
+}

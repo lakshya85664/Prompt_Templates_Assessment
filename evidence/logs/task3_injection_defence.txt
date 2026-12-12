@@ -1,0 +1,16 @@
+TASK 3 - PROMPT INJECTION DEFENCE
+Overall status: PASSED
+Trusted system instructions: preserved
+Untrusted user content: HTML escaped
+Valid output: accepted
+Injected/non-compliant output: rejected
+Quarantine: evidence\outputs\task3_quarantine.jsonl
+
+trusted_instruction_separation: PASSED
+untrusted_delimiter_escaping: PASSED
+valid_output_acceptance: PASSED
+injected_output_rejection: PASSED
+
+Security limitation:
+Prompt isolation and output validation reduce risk but cannot guarantee that an LLM will never follow an injection.
+Trace: traces\task3_injection_defence.json

@@ -1,0 +1,13 @@
+TASK 4 - SEMANTIC PROMPT VERSIONING
+Overall status: PASSED
+Versioning format: MAJOR.MINOR.PATCH
+
+Loaded prompt versions:
+- 1.0.0: Initial sentiment classification prompt.
+- 1.1.0: Improved sentiment classification prompt with clearer handling of mixed sentiment.
+
+Available versions: ['1.0.0', '1.1.0']
+Missing version rejected: True
+Prompt files are stored as JSON.
+Existing versions are immutable by default.
+Trace: traces\task4_versioning.json

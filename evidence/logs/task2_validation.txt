@@ -1,0 +1,24 @@
+TASK 2 - STRICT PROMPT VALIDATION
+Overall status: PASSED
+Template version: 1.0.0
+Required variables: ['text']
+Partial variables: {'version': '1.0.0'}
+
+Case: valid_input
+Status: PASSED
+
+Case: missing_variable
+Status: REJECTED
+Error: Prompt input validation failed: missing variables: ['text']
+
+Case: extra_variable
+Status: REJECTED
+Error: Prompt input validation failed: unexpected variables: ['unexpected']
+
+Case: partial_variable_override
+Status: REJECTED
+Error: Prompt input validation failed: unexpected variables: ['version']
+
+Total checks: 4
+All validation demonstrations completed successfully.
+Trace: traces\task2_validation.json
